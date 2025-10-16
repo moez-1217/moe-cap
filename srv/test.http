@@ -1,0 +1,15 @@
+### Test with Mock User 'authenticated'
+POST http://localhost:8080/odata/v4/My_SRV/MoeSet
+Authorization: Basic YXV0aGVudGljYXRlZDo=
+Content-Type: application/json
+
+{
+  "testKey": "key112",
+  "inputData": "my test"
+}
+
+
+###Get
+Get http://localhost:8080/odata/v4/My_SRV/MoeSet
+Authorization: Basic YXV0aGVudGljYXRlZDo=
+Content-Type: application/json
